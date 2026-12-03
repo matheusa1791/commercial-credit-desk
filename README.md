@@ -1,5 +1,7 @@
 # Commercial Credit Desk
 
+[Open the live dashboard](https://commercial-credit-desk.streamlit.app/)
+
 A Python dashboard for reviewing the repayment capacity of small and medium-sized businesses. Start with a fictional borrower, size a commercial term loan, and see how revenue pressure, cost inflation and rate increases affect coverage. A companion to [Mortgage Lab](https://github.com/matheusa1791/mortgage-lab).
 
 [![Tests](https://github.com/matheusa1791/commercial-credit-desk/actions/workflows/tests.yml/badge.svg)](https://github.com/matheusa1791/commercial-credit-desk/actions/workflows/tests.yml)
